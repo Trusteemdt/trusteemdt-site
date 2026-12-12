@@ -97,6 +97,9 @@ section.tdf{background:var(--forest);color:#14244a;border-bottom:0}
 .dfp .btn{background:#14244a;border-color:#14244a;color:#f1f3f6}
 .dfp .btn:hover{background:#8c2a22;border-color:#8c2a22;color:#f1f3f6}
 @media (max-width:640px){.dfp{grid-template-columns:1fr;justify-items:start}}
+.abt{display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr);gap:2rem 2.5rem;align-items:center}
+.abt-img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+@media (max-width:640px){.abt{grid-template-columns:1fr}.abt-img{max-width:20rem}}
 
 .contact{text-align:center}
 .contact .mail{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(1.3rem,5vw,2rem);font-weight:700}
@@ -211,11 +214,15 @@ footer .flogo img{display:block;height:130px;width:auto}
   </div>
 </div></section>
 
-<section class="alt" id="about"><div class="wrap">
-  <span class="eyebrow">Open to scrutiny</span>
-  <h2>Look me up</h2>
-  <p class="sub">I hold an office, so you should know who holds it. My background, my writing and my public profiles are on my own site. Nothing is hidden, and you do not need my permission to check.</p>
-  <a class="btn" href="https://marktucker.com.au/#about">About me</a>
+<section class="alt" id="about"><div class="wrap abt">
+  <img class="abt-img" src="https://marktucker.com.au/pic-144__proof.jpg" width="800" height="653" alt="Mark Tucker" loading="lazy">
+  <div>
+    <span class="eyebrow">Open to scrutiny</span>
+    <h2>Look me up</h2>
+    <p class="sub">You would never know me by the way I dress. You will know me by the way I act and get things done. I organise; it is what I do, and I hate things out of place. I will do the same with every office I hold.</p>
+    <p class="sub">I hold an office, so you should know who holds it. My background, my writing and my public profiles are on my own site. Nothing is hidden, and you do not need my permission to check.</p>
+    <a class="btn" href="https://marktucker.com.au/#about">About me</a>
+  </div>
 </div></section>
 
 <section class="dark" id="private"><div class="wrap">
