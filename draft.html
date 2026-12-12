@@ -86,11 +86,17 @@ tr:last-child td{border-bottom:0}
 .terms{columns:2 20rem;column-gap:3rem;margin:1.2rem 0 0;padding-left:1.2rem}
 .terms li{margin-bottom:.6rem;break-inside:avoid}
 
-/* digital footprint box */
-.dfp{border:1px solid var(--gold-lt);outline:1px solid var(--gold-lt);outline-offset:-8px;padding:2rem 1.8rem;background:var(--forest-2)}
-.dfp h3{font-size:1.5rem;margin:.3rem 0 .6rem;color:var(--cream)}
-.dfp p{color:#d9d3bf}
-.dfp ul{margin:0 0 1.4rem;padding-left:1.2rem;color:#d9d3bf}
+/* digital footprint box: The Digital Footprint's own navy and brick */
+section.tdf{background:#f1f3f6;color:#14244a;border-bottom:1px solid #b9c1cf}
+.dfp{display:grid;grid-template-columns:auto 1fr;gap:1.8rem 2.4rem;align-items:center;background:#fbfcfd;border:1px solid #14244a;outline:1px solid #8c2a22;outline-offset:-8px;padding:2.2rem 2.2rem}
+.dfp .eyebrow{color:#8c2a22}
+.dfp h3{font-size:1.6rem;margin:.3rem 0 .6rem;color:#14244a}
+.dfp p{margin:0 0 .8rem;color:#4a5672}
+.dfp ul{margin:0 0 1.4rem;padding-left:1.2rem;color:#4a5672}
+.dfp img{display:block;height:150px;width:auto}
+.dfp .btn{background:#14244a;border-color:#14244a;color:#f1f3f6}
+.dfp .btn:hover{background:#8c2a22;border-color:#8c2a22;color:#f1f3f6}
+@media (max-width:640px){.dfp{grid-template-columns:1fr;justify-items:start}}
 
 .contact{text-align:center}
 .contact .mail{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(1.3rem,5vw,2rem);font-weight:700}
@@ -290,9 +296,11 @@ footer .flogo img{display:block;height:130px;width:auto}
   </ol>
 </div></section>
 
-<section class="dark" id="footprint"><div class="wrap">
+<section class="tdf" id="footprint"><div class="wrap">
   <div class="dfp">
-    <span class="eyebrow" style="color:var(--gold-lt)">Separate engagement</span>
+    <img data-fp alt="The Digital Footprint" width="91" height="150">
+    <div>
+    <span class="eyebrow">Separate engagement</span>
     <h3>The Digital Footprint</h3>
     <p>Privacy, reputation and digital estate services for families and their structures. They are engaged and invoiced separately, so the fiduciary appointment stays independent.</p>
     <ul>
@@ -301,6 +309,7 @@ footer .flogo img{display:block;height:130px;width:auto}
       <li>Web and social management, and website builds</li>
     </ul>
     <a class="btn" href="https://thedigitalfootprint.com.au" rel="noopener">Visit The Digital Footprint</a>
+    </div>
   </div>
 </div></section>
 
@@ -314,11 +323,11 @@ footer .flogo img{display:block;height:130px;width:auto}
 
 <footer><div class="wrap foot">
   <p style="margin:0">(&copy; 2026 Mark Tucker &middot; trusteemdt.com)<br><a href="https://thedigitalfootprint.com.au" rel="noopener">This site was developed by The Digital Footprint, for all your digital needs.</a></p>
-  <a class="flogo" href="https://thedigitalfootprint.com.au" rel="noopener" aria-label="The Digital Footprint"><img id="logo-img" alt="The Digital Footprint" width="79" height="130"></a>
+  <a class="flogo" href="https://thedigitalfootprint.com.au" rel="noopener" aria-label="The Digital Footprint"><img data-fp alt="The Digital Footprint" width="79" height="130"></a>
 </div></footer>
 
 <script>
-(function(){try{fetch('https://marktucker.com.au/img/logo.b64').then(function(r){return r.text()}).then(function(t){document.getElementById('logo-img').src='data:image/png;base64,'+t.trim()})}catch(e){}})();
+(function(){try{fetch('https://marktucker.com.au/img/logo.b64').then(function(r){return r.text()}).then(function(t){document.querySelectorAll('img[data-fp]').forEach(function(i){i.src='data:image/png;base64,'+t.trim()})})}catch(e){}})();
 </script>
 </body>
 </html>
