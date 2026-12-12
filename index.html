@@ -26,11 +26,12 @@ a:hover{color:var(--gold-deep)}
 
 /* header */
 header.top{background:var(--forest);color:var(--cream);border-bottom:3px solid var(--gold)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem;flex-wrap:wrap}
+header.top .wrap{max-width:72rem;display:flex;align-items:center;justify-content:space-between;gap:.4rem 1.2rem;padding-block:.7rem;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--cream)}
 .brand svg{width:54px;height:auto;display:block}
 .brand b{font-family:"Bodoni Moda",Georgia,serif;font-size:1.5rem;letter-spacing:.02em}
-nav{display:flex;flex-wrap:wrap;gap:.2rem 1.3rem;font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:900px){header.top .wrap{justify-content:center}.brand{justify-content:center}nav{justify-content:center;gap:.1rem .9rem;font-size:.68rem}}
 nav a{color:var(--cream);text-decoration:none;padding:.3rem 0;border-bottom:1px solid transparent}
 nav a:hover{color:var(--gold-lt);border-bottom-color:var(--gold-lt)}
 
@@ -57,7 +58,6 @@ section .sub{color:var(--soft);max-width:44rem;margin:0 0 2rem}
 section.dark .sub{color:#d9d3bf}
 section.dark h2{color:var(--cream)}
 section.dark a{color:var(--gold-lt)}
-
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.2rem}
 .card{background:var(--cream);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-7px;padding:1.6rem 1.5rem 1.4rem}
 section.alt .card{background:#f8f4e8}
@@ -133,7 +133,7 @@ footer .flogo img{display:block;height:130px;width:auto}
     <a href="#counsel">Counsel</a>
     <a href="#process">Process</a>
     <a href="#fees">Fees</a>
-    <a href="#footprint">The Digital Footprint</a>
+    <a href="#footprint">Digital Footprint</a>
     <a href="#contact">Contact</a>
   </nav>
 </div></header>
