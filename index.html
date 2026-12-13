@@ -13,8 +13,8 @@
 <style>
 :root{--forest:#1f3d2f;--forest-2:#264a39;--cream:#f4efe2;--cream-2:#ebe4d1;--gold:#b08d3c;--gold-lt:#d4b25e;--gold-deep:#6f5520;--soft:#4f6356;--rule:#cfc6ab}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:6.5rem}
-@media(max-width:900px){html{scroll-padding-top:10rem}}
+html{scroll-behavior:smooth;scroll-padding-top:8rem}
+@media(max-width:900px){html{scroll-padding-top:10.5rem}}
 body{margin:0;background:var(--cream);color:var(--forest);font-family:"Source Serif 4",Georgia,serif;font-size:1.075rem;line-height:1.7}
 a{color:var(--forest);text-decoration-color:var(--gold);text-underline-offset:3px}
 a:hover{color:var(--gold-deep)}
@@ -27,12 +27,12 @@ a:hover{color:var(--gold-deep)}
 
 /* header */
 header.top{background:var(--forest);color:var(--cream);border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:50}
-header.top .wrap{max-width:72rem;display:flex;align-items:center;justify-content:space-between;gap:.4rem 1.2rem;padding-block:.7rem;flex-wrap:wrap}
+header.top .wrap{max-width:72rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;padding-block:.6rem}
 .brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--cream)}
 .brand svg{width:54px;height:auto;display:block}
 .brand b{font-family:"Bodoni Moda",Georgia,serif;font-size:1.5rem;letter-spacing:.02em}
-nav{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
-@media(max-width:900px){header.top .wrap{justify-content:center}.brand{justify-content:center}nav{justify-content:center;gap:.1rem .9rem;font-size:.68rem}}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.1rem 1.3rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:900px){header.top .wrap{justify-content:center}.brand{justify-content:center}nav{gap:0 .8rem;font-size:.64rem}.brand svg{width:40px}.brand b{font-size:1.25rem}}
 nav a{color:var(--cream);text-decoration:none;padding:.3rem 0;border-bottom:1px solid transparent}
 nav a:hover{color:var(--gold-lt);border-bottom-color:var(--gold-lt)}
 
@@ -128,12 +128,12 @@ footer .flogo img{display:block;height:130px;width:auto}
 <header class="top"><div class="wrap">
   <a class="brand" href="#top" aria-label="Trusteemdt home"><svg class="logo" viewBox="105 56 160 178" aria-hidden="true"><use href="#sealg"/></svg><b>Trusteemdt</b></a>
   <nav aria-label="Sections">
-    <a href="#offices">Offices</a>
-    <a href="#conscience">Approach</a>
+    <a href="#offices">Six Offices</a>
+    <a href="#conscience">My Approach</a>
     <a href="#about">Look me up</a>
-    <a href="#counsel">Counsel</a>
+    <a href="#counsel">Note to Counsel</a>
     <a href="#process">Process</a>
-    <a href="#fees">Fees</a>
+    <a href="#fees">Fees Schedule</a>
     <a href="#footprint">Digital Footprint</a>
     <a href="#contact">Contact</a>
   </nav>
